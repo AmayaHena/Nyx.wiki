@@ -4,7 +4,7 @@
 
 # fileManager
 
-[[Usage]]
+[[Usage fileManager]]
 
 [[File Object]]
 
@@ -14,8 +14,8 @@
 
 # formatParser
 
-[[Usage]]
+[[Usage formatParser]]
 
 # typeConv
 
-[[Usage]]
+[[Usage typeConv]]
