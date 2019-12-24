@@ -10,6 +10,7 @@ ctor :
 File(std::string &path);
 ```
 parameter "path" : is the path of the file that you want to load
+
 ---
 Reload methods :
 ```c++
