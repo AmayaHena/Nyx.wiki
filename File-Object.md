@@ -5,7 +5,7 @@ The goal is to load everything in this object and use the getters to parse thing
 We can go for methods descriptions.
 
 ---
-ctor :
+**ctor**
 ```c++
 File(std::string &path);
 ```
