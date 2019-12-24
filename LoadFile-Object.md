@@ -1,1 +1,1 @@
-LoadFile Object
+LoadFile object, is a manager of the File object
