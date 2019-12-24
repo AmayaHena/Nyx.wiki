@@ -28,3 +28,30 @@ description : method will reload the file if the object already has a path
 parameter "path" : is the path of the file that you want to load
 
 return value : state of the loading, true for a good loading, else false
+
+---
+**Getters**
+```c++
+std::string &getExtension();
+```
+description : getter of the file extension (.txt, .cpp, ...)
+
+return value : string reference, extension of the file
+```c++
+std::string &getName();
+```
+description : getter of the name of the file
+
+return value : string reference, name of the file
+```c++
+std::string &getPath();
+```
+description : getter of the name of the file path
+
+return value : string reference, path of the file
+```c++
+std::vector<std::string> getContent();
+```
+description : getter of the content of the file
+
+return value : vector of string, content of the file
