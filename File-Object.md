@@ -17,10 +17,14 @@ parameter "path" : is the path of the file that you want to load
 bool refresh();
 ```
 description : method will reload the file if the object already has a path
+
 return value : state of the loading, true for a good loading, else false
+
 ```c++
 bool setPath(std::string &path);
 ```
 description : method will reload the file if the object already has a path
+
 parameter "path" : is the path of the file that you want to load
+
 return value : state of the loading, true for a good loading, else false
