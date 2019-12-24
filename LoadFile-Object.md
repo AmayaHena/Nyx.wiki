@@ -24,12 +24,16 @@ description : load a file
 
 parameter "path" : the path of the file to load
 
+return value : state of the loading, true for a good loading, else false
+
 ```c++
 bool load(std::vector<std::string> path);
 ```
 description : load multiples files
 
 parameter "path" : paths of the files to load
+
+return value : state of the loading, true for a good loading, else false
 
 ```c++
 void delFile(size_t position);
