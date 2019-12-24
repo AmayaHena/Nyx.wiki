@@ -41,3 +41,24 @@ void delFile(size_t position);
 description : delete a file from the fileManager
 
 parameter "position" : is the position of the file to delete
+
+---
+**Getter**
+```c++
+std::vector<File> getAllFile();
+```
+description : will return every file(s) of the fileManager
+
+return value : all the file(s) of fileManager
+
+```c++
+File &getFileByExtension(std::string extension, size_t position);
+```
+description : will return the first File object with an specific extension from a specific position
+
+parameter "extension" : extension to look for
+
+parameter "position" : position where the method will look for, if you doesnt give this argument it will begin at 0
+
+return value : ref to File object
+
