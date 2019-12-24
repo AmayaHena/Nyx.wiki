@@ -52,7 +52,7 @@ description : will return every file(s) of the fileManager
 return value : all the file(s) of fileManager
 
 ```c++
-File &getFileByExtension(std::string extension, size_t position);
+File &getFileByExtension(std::string extension, size_t position = 0);
 ```
 description : will return the first File object with an specific extension from a specific position
 
@@ -62,3 +62,40 @@ parameter "position" : position where the method will look for, if you doesnt gi
 
 return value : ref to File object
 
+```c++
+std::vector<File> getAFileByExtension(std::string extension);
+```
+description : will return all the File(s) with the current extension
+
+parameter "extension" : extension to look for
+
+return value : vector of File object
+
+```c++
+File &getFileByName(std::string name, size_t position = 0);
+```
+description : will return the first File object with an specific name from a specific position
+
+parameter "name" : name to look for
+
+parameter "position" : position where the method will look for, if you doesnt give this argument it will begin at 0
+
+return value : ref to File object
+
+```c++
+std::vector<File> getAFileByName(std::string name);
+```
+description : will return all the File(s) with the current extension
+
+parameter "extension" : extension to look for
+
+return value : vector of File object
+
+```c++
+File &getFileByPath(std::string path);
+```
+description : will return the File object according to his path
+
+parameter "path" : path to look for
+
+return value : ref to File object
