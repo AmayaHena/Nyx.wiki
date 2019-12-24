@@ -5,14 +5,14 @@ The goal is to load everything in this object and use the getters to parse thing
 We can go for methods descriptions.
 
 ---
-**ctor**
+**Ctor**
 ```c++
 File(std::string &path);
 ```
 parameter "path" : is the path of the file that you want to load
 
 ---
-Reload methods :
+**Reload methods**
 ```c++
 bool refresh();
 ```
