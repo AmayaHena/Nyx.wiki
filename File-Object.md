@@ -36,7 +36,7 @@ parameter "path" : is the path of the file that you want to load
 return value : state of the loading, true for a good loading, else false
 
 ---
-**Getters**
+**Getter of File objects**
 ```c++
 std::string &getExtension();
 ```
