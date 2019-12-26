@@ -12,6 +12,8 @@
 
 [[ParserFile Object]]
 
+[[Code Sample]]
+
 # formatParser
 
 [[Usage formatParser]]
