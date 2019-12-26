@@ -150,3 +150,115 @@ int main()
 
 ---
 **parserFile**
+```c++
+/*
+** PERSONAL PROJECT, 2019
+** LibParse
+** File description:
+** main
+*/
+
+#include "LoadFile.hpp"
+#include "File.hpp"
+#include "ParserFile.hpp"
+
+#include <iostream>
+#include <vector>
+
+int main()
+{
+    /* constructor */
+    fileManager::LoadFile F;
+    fileManager::ParserFile P;
+
+    /* --- TESTING CLEAN CONTENT --- */
+    /* ---         BEGIN         --- */
+    // Basic Load
+    std::cout << "crash load foo/bar/moe.txt" << std::endl;
+    if (!F.load("foo/bar/moe.txt")) {
+        return 84;
+    }
+
+    std::vector<std::string> vec = F[0].getContent();
+
+    std::cout << "---" << std::endl;
+    for (const std::string &s : vec)
+        std::cout << s << "END" << std::endl;
+    std::cout << "---" << std::endl;
+    std::cout << std::endl;
+
+    // Clean content this File
+    std::vector<std::string> v = P.cleanContent(F[0]);
+
+    std::cout << "---" << std::endl;
+    for (const std::string &s : v)
+        std::cout << s << "END" << std::endl;
+    std::cout << "---" << std::endl;
+    std::cout << std::endl;
+
+    v.clear();
+
+    // Clean content error case
+    if (!F.load("foo/errorcase.txt")) {
+        std::cout << "error case load foo/errorcase.txt" << std::endl;
+        return 84;
+    }
+
+    v = P.cleanContent(F[1]);
+    std::cout << "---" << std::endl;
+    for (const std::string &s : v)
+        std::cout << s << "END" << std::endl;
+    std::cout << "---" << std::endl;
+    std::cout << std::endl;
+
+    for (unsigned int i = 0; i < F.getFileNumber(); i++)
+        F.delFile(i);
+
+    F.delFile(0);
+    std::cout << "number of files : " << F.getFileNumber() << std::endl;
+    std::cout << "---" << std::endl;
+    std::cout << std::endl;
+    /* ---          END          --- */
+    /* --- TESTING CLEAN CONTENT --- */
+
+
+    /* --- TESTING SEARCH STR --- */
+    /* ---        BEGIN       --- */
+    // Basic Load
+    if (!F.load("foo/bar/moe.txt")) {
+        std::cout << "crash load foo/bar/moe.txt" << std::endl;
+        return 84;
+    }
+
+    // Test for FindStr
+    std::cout << "Line for <NYA> in moe.txt" << std::endl;
+    std::cout << P.findStr("NYA", F[0]) << "END" << std::endl;
+    std::cout << std::endl;
+
+    // Test for FindAStr
+    std::cout << "ALL Line for <A> in moe.txt" << std::endl;
+    std::vector<std::string> vASTR = P.findAStr("A", F[0]);
+    for (const std::string &s : vASTR)
+        std::cout << s << std::endl;
+    std::cout << std::endl;
+
+    // Test ERROR CASE for FindStr
+    std::cout << "Line for <GHFD> in moe.txt" << std::endl;
+    std::cout << P.findStr("GHFD", F[0]) << "END" << std::endl;
+    std::cout << std::endl;
+
+    // Test ERROR CASE for FindAStr
+    std::cout << "ALL Line for <GHFD> in moe.txt" << std::endl;
+    std::vector<std::string> vASTREC = P.findAStr("GHFD", F[0]);
+    for (const std::string &s : vASTREC)
+        std::cout << s << std::endl;
+    std::cout << std::endl;
+
+    for (unsigned int i = 0; i < F.getFileNumber(); i++)
+        F.delFile(i);
+    /* ---          END       --- */
+    /* --- TESTING SEARCH STR --- */
+
+    return 0;
+}
+```
