@@ -5,7 +5,7 @@ The goal is too load or get a lot of File object as once.
 Here is the method description.
 
 ---
-__**Ctor**__
+**Ctor**
 ```c++
 LoadFile(std::string path);
 ```
