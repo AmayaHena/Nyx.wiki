@@ -130,7 +130,7 @@ return value : number of file(s) loaded for a given name
 ---
 **Overloading Operator**
 ```c++
-File &operator[](size_t poisition);
+File &operator[](size_t position);
 ```
 decription : will return the file for the given position
 
