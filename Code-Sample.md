@@ -1,6 +1,7 @@
 Some code sample
 
 Since the fileManager, is here to work with file, you'll have to create these
+
 ---
 **File**
 ```c++
