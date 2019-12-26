@@ -43,7 +43,7 @@ description : delete a file from the fileManager
 parameter "position" : is the position of the file to delete
 
 ---
-**Getter**
+**Getter File object**
 ```c++
 std::vector<File> getAllFile();
 ```
@@ -99,3 +99,41 @@ description : will return the File object according to his path
 parameter "path" : path to look for
 
 return value : ref to File object
+
+---
+**Getter stats fileLoad**
+```c++
+size_t getFileNumber();
+```
+description : will return the number of file(s) loaded
+
+return value : number of file(s)
+
+```c++
+size_t getFileNumberWExtension(std::string extension);
+```
+decription : will return the number of file(s) loaded for a given extension
+
+parameter "extension" : the extension to look for
+
+return value : number of file(s) loaded for a given extension
+
+```c++
+size_t getFileNumberWName(std::string name);
+```
+decription : will return the number of file(s) loaded for a given name
+
+parameter "name" : the name to look for
+
+return value : number of file(s) loaded for a given name
+
+---
+**Overloading Operator**
+```c++
+File &operator[](size_t poisition);
+```
+decription : will return the file for the given position
+
+parameter "position" : the position to look for
+
+return value : file for the given position
