@@ -1,6 +1,6 @@
 LoadFile object, is a manager of the File object
 
-The goal is too load or get a lot of File object as once.
+The goal is to load or get a lot of File object as once.
 
 Here is the method description.
 
