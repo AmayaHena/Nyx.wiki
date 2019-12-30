@@ -18,6 +18,12 @@
 
 [[Usage formatParser]]
 
+[[jsonParser]]
+
+[[xmlParser]]
+
+[[Code Sample]]
+
 # typeConv
 
 [[Usage typeConv]]
