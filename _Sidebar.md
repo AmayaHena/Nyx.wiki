@@ -12,7 +12,7 @@
 
 [[ParserFile Object]]
 
-[[Code Sample]]
+[[Code Sample fileManager]]
 
 # formatParser
 
@@ -22,7 +22,7 @@
 
 [[xmlParser]]
 
-[[Code Sample]]
+[[Code Sample formatParser]]
 
 # typeConv
 
