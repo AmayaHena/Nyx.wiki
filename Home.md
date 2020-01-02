@@ -1,4 +1,4 @@
-Welcome to the LibParse wiki!
+Welcome to the Nyx wiki!
 
 This project is a try to make an easy and useful lib to parse things.
 
