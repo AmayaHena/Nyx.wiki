@@ -2,28 +2,22 @@
 
 [[Home]]
 
-# fileManager
+# FileManager
 
-[[Usage fileManager]]
+[[File]]
 
-[[File Object]]
+[[Loader]]
 
-[[LoadFile Object]]
+[[Parser]]
 
-[[ParserFile Object]]
+# FormatParser
 
-[[Code Sample fileManager]]
+[[JSONParser]]
 
-# formatParser
+[[XMLParser]]
 
-[[Usage formatParser]]
+# Code Sample
 
-[[jsonParser]]
+[[Code Sample FileManager]]
 
-[[xmlParser]]
-
-[[Code Sample formatParser]]
-
-# typeConv
-
-[[Usage typeConv]]
+[[Code Sample FormatParser]]
