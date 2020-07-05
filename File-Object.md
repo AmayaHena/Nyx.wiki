@@ -8,52 +8,58 @@ File object is composed of :
 
 ---
 **Ctor**
+
 ```c++
-File(std::string &path);
+File();
 ```
-parameter "path" : is the path of the file that you want to load
+USAGE: classic default ctor
 
 ---
-**Reload methods**
-```c++
-bool refresh();
-```
-description : method will reload the file if the object already has a path
-
-return value : state of the loading, true for a good loading, else false
 
 ```c++
-bool setPath(std::string &path);
+File(const File &f);
 ```
-description : method will reload the file if the object already has a path
-
-parameter "path" : is the path of the file that you want to load
-
-return value : state of the loading, true for a good loading, else false
+USAGE: classic copy ctor
+PARAMETER:
+f: File Object
 
 ---
-**Getter of File objects**
-```c++
-std::string &getExtension();
-```
-description : getter of the file extension (.txt, .cpp, ...)
 
-return value : string reference, extension of the file
 ```c++
-std::string &getName();
+File(const std::string &path);
 ```
-description : getter of the name of the file
+USAGE: set the path at the given path
+PARAMETER:
+path: a path to a file
 
-return value : string reference, name of the file
+---
+**Path Change**
+
 ```c++
-std::string &getPath();
+bool setPath(const std::string &path);
 ```
-description : getter of the name of the file path
+USAGE: change the current path to the given path
+PARAMETER:
+path: a path to a file
 
-return value : string reference, path of the file
+---
+**Getters**
+
 ```c++
-std::vector<std::string> getContent();
+const std::string &getExtension() const;
 ```
-description : getter of the content of the file
+USAGE: give the extension of the current path
 
-return value : vector of string, content of the file
+---
+
+```c++
+const std::string &getName() const;
+```
+USAGE: give the name of the current path
+
+---
+
+```c++
+const std::string &getPath() const;
+```
+USAGE: give the current path set
