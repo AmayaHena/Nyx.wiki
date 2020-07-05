@@ -1,14 +1,10 @@
-File object is here to represent a file (example.c, example_2.txt, ...)
-
-The goal is to load everything in this object and use the getters to parse things.
+File object is here to represent a file.
 
 File object is composed of :
-- extension (extension of the file)
-- name (name of the file)
-- path (path given to load the file)
-- content (content of the file)
-
-We can go for methods descriptions.
+- extension : (extension of the file)
+- name :      (name of the file)
+- path :      (path given to load the file)
+- content :   (the content of the file)
 
 ---
 **Ctor**
