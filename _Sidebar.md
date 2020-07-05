@@ -4,11 +4,11 @@
 
 # FileManager
 
-[[File]]
+[[File Object]]
 
-[[Loader]]
+[[LoadeFile Object]]
 
-[[Parser]]
+[[ParserFile Object]]
 
 # FormatParser
 
