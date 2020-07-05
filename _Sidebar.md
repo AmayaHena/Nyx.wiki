@@ -6,7 +6,7 @@
 
 [[File Object]]
 
-[[LoaderFile Object]]
+[[LoadFile Object]]
 
 [[ParserFile Object]]
 
