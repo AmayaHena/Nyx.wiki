@@ -1,4 +1,4 @@
-##Welcome to the Nyx wiki!
+Welcome to the Nyx wiki!
 
 This project is a try to make a useful lib to parse things.
 
