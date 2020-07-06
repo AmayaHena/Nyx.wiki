@@ -4,20 +4,24 @@
 ```c++
 File();
 ```
-USAGE: classic default ctor
+**USAGE**: classic default ctor
 
 ```c++
 File(const File &f);
 ```
 USAGE: classic copy ctor
+
 PARAMETER:
+
 f: File Object
 
 ```c++
 File(const std::string &path);
 ```
 USAGE: set the path at the given path
+
 PARAMETER:
+
 path: a path to a file
 
 **Path Change**
@@ -26,7 +30,9 @@ path: a path to a file
 bool setPath(const std::string &path);
 ```
 USAGE: change the current path to the given path
+
 PARAMETER:
+
 path: a path to a file
 
 **Getters**
