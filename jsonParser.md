@@ -1,69 +1,61 @@
-jsonParser is an object to parse JSON file (very simple ones).
-
-The goal is to have only one parser for this type of file.
-
-We can go for methods descriptions.
-
+**Ctor**
 ---
-**Parse JSON all Data**
+
 ```c++
-std::vector<std::pair<std::string, std::string>> parse(fileManager::File f);
-std::vector<std::pair<std::string, std::string>> parse(std::vector<std::string> v);
+JSONParser();
 ```
+**USAGE**: classic default ctor
 
-description : get all data from a json file
-
-parameter "f" : file loaded as json
-
-parameter "v" : content of a json file
-
-return value : vector with the LValue and the RValue
-
+**Parse**
 ---
-**Parse JSON with a section name**
 ```c++
-std::vector<std::pair<std::string, std::string>> parse(fileManager::File f, std::string match);
-std::vector<std::pair<std::string, std::string>> parse(std::vector<std::string> v, std::string match);
+std::vector<std::pair<std::string, std::string>> parse(FileManager::File &f);
+std::vector<std::pair<std::string, std::string>> parse(const std::vector<std::string> &v);
 ```
+**USAGE**: parse all the data that a .json file contains
 
-description : get all data from a section of a json file
+**PARAMETER**:
 
-parameter "f" : file loaded as json
+f: File object
 
-parameter "v" : content of a json file
+v: vector of string
 
-parameter "match" : section to look for
-
-return value : vector with the LValue and the RValue of the section
-
----
-**Parse JSON for one data**
 ```c++
-std::string parseOne(fileManager::File f, std::string match);
-std::string parseOne(std::vector<std::string> v, std::string match);
+std::vector<std::pair<std::string, std::string>> parse(FileManager::File &f, const std::string &match);
+std::vector<std::pair<std::string, std::string>> parse(const std::vector<std::string> &v, const std::string &match);
 ```
+**USAGE**: parse all the data that a section contains
 
-description : get one data from a json file
+**PARAMETER**:
 
-parameter "f" : file loaded as json
+f: File object
 
-parameter "v" : content of a json file
+v: vector of string
 
-parameter "match" : match to look for
+match: section to parse
 
-return value : string with the RValue
-
----
-**Get all section name**
 ```c++
-std::vector<std::string> getSection(fileManager::File f);
-std::vector<std::string> getSection(std::vector<std::string> v);
+std::string parseRV(FileManager::File &f, const std::string &match);
+std::string parseRV(const std::vector<std::string> &v, const std::string &match);
 ```
+**USAGE**: parse a specific value, return the RV
 
-description : get all sections name from a json file
+**PARAMETER**:
 
-parameter "f" : file loaded as json
+f: File object
 
-parameter "v" : content of a json file
+v: vector of string
 
-return value : string with the RValue
+match: LV to look for
+
+```c++
+std::vector<std::string> getSection(FileManager::File &f);
+std::vector<std::string> getSection(const std::vector<std::string> &v);
+```
+**USAGE**: parse all the sections name in a .json
+
+**PARAMETER**:
+
+f: File object
+
+v: vector of string
