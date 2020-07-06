@@ -15,9 +15,3 @@
 [[JSONParser]]
 
 [[XMLParser]]
-
-# Code Sample
-
-[[Code Sample FileManager]]
-
-[[Code Sample FormatParser]]
