@@ -35,6 +35,41 @@ bool setPath(const std::string &path);
 
 path: a path to a file
 
+**Management**
+---
+```c++
+bool isFile();
+```
+**USAGE**: check if the file exists
+
+```c++
+bool create();
+```
+**USAGE**: create the file if it doesn't exist yet
+
+```c++
+bool create(const std::vector<std::string> &in);
+```
+**USAGE**: create the if it doesn't exist yet, and write text inside
+
+**PARAMETER**:
+
+in: text will be written in the file
+
+```c++
+bool write(const std::vector<std::string> &in);
+```
+**USAGE**: write text in the file
+
+**PARAMETER**:
+
+in: text will be written in the file
+
+```c++
+bool rm();
+```
+**USAGE**: delete the current file
+
 **Getters**
 ---
 
