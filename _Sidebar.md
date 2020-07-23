@@ -18,4 +18,4 @@
 
 # CodeSample
 
-[[File Sample]]
+[[FileZ]]
