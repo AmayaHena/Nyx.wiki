@@ -1,4 +1,8 @@
-#Create Files, path written in "foo.txt" in this example
+
+**Create Files, path written in "foo.txt" in this example**
+
+---
+
 ```cpp
 FileManager::File file("foo.txt"); // Declaration of the File Object
 
