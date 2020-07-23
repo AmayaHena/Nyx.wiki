@@ -1,4 +1,4 @@
-##Creating a bunch of files, with the paths written in a file
+**Creating a bunch of files, with the paths written in a file**
 ```cpp
 FileManager::File file("foo.txt"); // Declaration of the File Object
 
@@ -11,6 +11,4 @@ for (const std::string &s : file.getContent()) { // Read the content of the file
     else
         file.create(); // Create the file with the name @s
 }
-
-return 0;
 ```
