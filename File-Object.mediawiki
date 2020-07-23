@@ -1,0 +1,16 @@
+##Creating a bunch of files, with the paths written in a file
+```cpp
+FileManager::File file("foo.txt"); // Declaration of the File Object
+
+if (!file.isFile()) // Check if the file () exist
+    return 84;
+
+for (const std::string &s : file.getContent()) { // Read the content of the file ("foo.txt")
+    if (file.setPath(s)) // Check if the file already exist and load it
+        return 84;
+    else
+        file.create(); // Create the file with the name @s
+}
+
+return 0;
+```
