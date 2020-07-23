@@ -1,5 +1,4 @@
 **Create Files, path written in "foo.txt" in this example**
-
 ---
 
 ```cpp
