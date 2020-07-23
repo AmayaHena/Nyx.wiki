@@ -1,7 +1,4 @@
-**Ctor**
----
-
-
+#Create Files
 ```cpp
 FileManager::File file("foo.txt"); // Declaration of the File Object
 
