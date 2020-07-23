@@ -15,7 +15,3 @@
 [[JSONParser]]
 
 [[XMLParser]]
-
-# CodeSample
-
-[[FileZ]]
