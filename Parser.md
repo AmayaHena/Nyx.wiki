@@ -6,11 +6,11 @@ Parser();
 ```
 **USAGE**: classic default ctor
 
-**Clean**
+**Trim**
 ---
 ```c++
-std::vector<std::string> clean(File &f);
-std::vector<std::string> clean(std::vector<std::string> &v);
+std::vector<std::string> trim(File &f);
+std::vector<std::string> trim(std::vector<std::string> &v);
 ```
 **USAGE**: remove the empty lines and trailing white spaces
 
@@ -37,3 +37,16 @@ f: File object
 v: vector of string
 
 i: begin to look for the match from this range
+
+```c++
+std::string getRawString(const std::string &s, const char c = '\"', size_t i = 0) const;
+```
+**USAGE**: get a substring form (s) with between two characters (c) from a range (i)
+
+**PARAMETER**:
+
+s: string to get the substring
+
+v: character to look for
+
+i: begin to look for the range
